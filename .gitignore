@@ -1,0 +1,20 @@
+# Credentials and local configuration
+.env
+backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+backend/venv/
+.venv/
+
+# JavaScript
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Local editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
